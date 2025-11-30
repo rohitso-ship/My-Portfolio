@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rohit — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <div class="logo">Rohit Sonar</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero hidden">
+        <img src="Passport_photo.jpg" alt="My Photo" class="profile-img" />
+
+        <h1>Hello, I'm Rohit <span id="typing"></span></h1>
+        <p class="tagline">Web Developer | Engineering Student </p>
+
+        <a href="#about" class="btn">Explore More</a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about hidden">
+        <h2>About Me</h2>
+
+        <p>
+            I am a passionate <strong>E&TC Engineer</strong> who loves technology,
+            expressing ideas, sharing knowledge, and inspiring people with meaningful work.
+        </p>
+
+        <p>
+            Currently, I am pursuing my degree at  
+            <strong>MIT Academy of Engineering</strong>, specializing in
+            <strong>Electronics & Telecommunication</strong>.
+        </p>
+
+        <p>I aim to build a career in Embedded Technology and Development.</p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects hidden">
+        <h2>My Projects</h2>
+
+        <div class="project-grid">
+            <div class="project-card hidden">
+                <h3>Gas Leakage Detection System</h3>
+                <p>The Gas Leakage Detection System is a safety-focused embedded project designed to detect hazardous gas levels in real time and prevent potential accidents. The system uses an MQ-series gas sensor (such as MQ-2 or MQ-5) to continuously monitor the concentration of gases like LPG, methane, and smoke in the environment. When gas levels exceed a predefined safety threshold, the system instantly triggers multiple alerts—including a buzzer alarm, LED indicator, and optional message notification—ensuring quick awareness and timely action. The core controller processes sensor data and activates safety responses reliably.</p>
+            </div>
+
+            <div class="project-card hidden">
+                <h3>Vehicle fault diagnostic system using Machine learning</h3>
+                <p>The Vehicle Fault Diagnostic System is an AI-driven solution designed to automatically detect and predict faults in automotive systems using machine learning techniques. ML models classify issues such as engine misfires, sensor failures, and abnormal performance patterns, helping users prevent breakdowns and improve safety.</p>
+            </div>
+
+            <div class="project-card hidden">
+                <h3>Hand gesture recognition system</h3>
+                <p>The Hand Gesture Recognition System recognizes hand movements using machine learning and image processing. By analyzing input through a camera and classifying gestures with CNN models, it enables contactless interaction for automation, robotics, and assistive technology.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="certificates hidden">
+        <h2>My Certificates</h2>
+
+        <div class="cert-grid">
+            <div class="cert-card hidden">
+                <img src="Rohit_HTML.png" alt="Certificate 1" />
+                <p>Certificate: HTML</p>
+            </div>
+
+            <div class="cert-card hidden">
+                <img src="Rohit_CSS.png" alt="Certificate 2" />
+                <p>Certificate: CSS</p>
+            </div>
+
+            <div class="cert-card hidden">
+                <img src="Rohit_IOT.png" alt="Certificate 3" />
+                <p>IOT Architectural Engineering</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact hidden">
+        <h2>Contact Me</h2>
+
+        <p>Email: <strong>202402070044@mitaoe.ac</strong></p>
+        <p>Phone: <strong>+91-9022475449 </strong></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Rohit Sonar — All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
